@@ -34,7 +34,7 @@ On the Scheduled page each task shows its next and last run and how many times i
 ## Tips
 
 - Put recurring tasks on a cheap model, and give a task its own model only when it needs a stronger one.
-- Turn on **Send the result to my phone (Telegram)** for tasks whose result you want to see right away. See [Phone (Telegram)](Phone-Telegram).
+- Turn on **Send the result to my phone (Telegram)** for tasks whose result you want to see right away. See [Phone (Telegram)](Phone-Telegram.md).
 - Use **Plain reminder** for simple reminders; it costs no tokens.
 
 ## Limits and safety
@@ -48,8 +48,8 @@ On the Scheduled page each task shows its next and last run and how many times i
 
 ## See also
 
-- [Make](Make)
-- [Phone (Telegram)](Phone-Telegram)
-- [Brains](Brains)
-- [Security and App Lock](Security-and-App-Lock)
-- [Providers and Models](Providers-and-Models)
+- [Make](Make.md)
+- [Phone (Telegram)](Phone-Telegram.md)
+- [Brains](Brains.md)
+- [Security and App Lock](Security-and-App-Lock.md)
+- [Providers and Models](Providers-and-Models.md)

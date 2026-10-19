@@ -47,7 +47,7 @@ Edited brains are saved as `<userData>/brains/<slug>.md`, with frontmatter (`nam
 
 ## See also
 
-- [Sub-Agents](Sub-Agents)
-- [Skills](Skills)
-- [Providers and Models](Providers-and-Models)
-- [Usage Limits](Usage-Limits)
+- [Sub-Agents](Sub-Agents.md)
+- [Skills](Skills.md)
+- [Providers and Models](Providers-and-Models.md)
+- [Usage Limits](Usage-Limits.md)

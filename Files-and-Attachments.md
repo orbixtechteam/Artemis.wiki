@@ -72,7 +72,7 @@ HTML, SVG, Markdown, code, CSV and spreadsheet results open in a side panel next
 
 - Name the file when you know it ("edit `src/App.jsx`"); Artemis then reads only that file instead of searching.
 - For big files, ask about a section or a function. Artemis reads an outline and then just the lines it needs.
-- Files and Notes are different places. Notes live in the Notes folder; project files live in the project folder. See [Notes](Notes).
+- Files and Notes are different places. Notes live in the Notes folder; project files live in the project folder. See [Notes](Notes.md).
 
 ## Limits and safety
 
@@ -83,7 +83,7 @@ HTML, SVG, Markdown, code, CSV and spreadsheet results open in a side panel next
 
 ## See also
 
-- [Tools and Approvals](Tools-and-Approvals)
-- [Chat and Projects](Chat-and-Projects)
-- [Notes](Notes)
-- [Phone (Telegram)](Phone-Telegram)
+- [Tools and Approvals](Tools-and-Approvals.md)
+- [Chat and Projects](Chat-and-Projects.md)
+- [Notes](Notes.md)
+- [Phone (Telegram)](Phone-Telegram.md)

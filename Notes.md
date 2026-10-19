@@ -56,7 +56,7 @@ Notes and project files are different places. If Artemis asks for a note that do
 
 ## Files library
 
-Files you attach to chats are kept in a separate **Files library** (default `Documents/Artemis/Files`), shown on the **Files** page. With **Notes knowledge base** on, Artemis can also list, search and read files there (`library_*` tools); writing and deleting library files ask first. See [Files and Attachments](Files-and-Attachments).
+Files you attach to chats are kept in a separate **Files library** (default `Documents/Artemis/Files`), shown on the **Files** page. With **Notes knowledge base** on, Artemis can also list, search and read files there (`library_*` tools); writing and deleting library files ask first. See [Files and Attachments](Files-and-Attachments.md).
 
 ## Tips
 
@@ -71,7 +71,7 @@ Files you attach to chats are kept in a separate **Files library** (default `Doc
 
 ## See also
 
-- [Memory](Memory)
-- [Files and Attachments](Files-and-Attachments)
-- [Quick Window and Shortcuts](Quick-Window-and-Shortcuts)
-- [MCP](MCP)
+- [Memory](Memory.md)
+- [Files and Attachments](Files-and-Attachments.md)
+- [Quick Window and Shortcuts](Quick-Window-and-Shortcuts.md)
+- [MCP](MCP.md)

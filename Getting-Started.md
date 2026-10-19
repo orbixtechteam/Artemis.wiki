@@ -31,7 +31,7 @@ Artemis has no built-in model provider. You bring your own.
 5. Click **Fetch models** to load the provider's model list, then pick models with **Add a model**.
 6. Click **Test connection** to check, then **Add provider**.
 
-See [Providers and Models](Providers-and-Models) for details on each provider type.
+See [Providers and Models](Providers-and-Models.md) for details on each provider type.
 
 ### 3. Pick a default model
 
@@ -64,18 +64,18 @@ Type in the message box and press Enter. Try something like "List the files in t
 ## Tips
 
 - Small local models work better with fewer tools. Turn tools off per chat with the **Tools** pill next to the model picker.
-- Set a spending limit early in Settings → Usage limits. See [Usage Limits](Usage-Limits).
+- Set a spending limit early in Settings → Usage limits. See [Usage Limits](Usage-Limits.md).
 - If you used ChatGPT or Claude before, import your history from Settings → General → Import. See [Files and Attachments](Files-and-Attachments.md#import-chats-from-chatgpt-or-claude).
 - Upgrading from the older Ares builds: quit the app and run `pnpm migrate:ares` (dry run), then `pnpm migrate:ares -- --apply`.
 
 ## Limits and safety
 
-- File tools stay inside the project folder unless **Full file access** is on, and every change asks first unless you turn on auto-allow. See [Tools and Approvals](Tools-and-Approvals).
+- File tools stay inside the project folder unless **Full file access** is on, and every change asks first unless you turn on auto-allow. See [Tools and Approvals](Tools-and-Approvals.md).
 - Data (chats, notes, memory) is stored locally. Keys are encrypted with the OS keychain.
 
 ## See also
 
-- [Providers and Models](Providers-and-Models)
-- [Chat and Projects](Chat-and-Projects)
-- [Tools and Approvals](Tools-and-Approvals)
-- [Troubleshooting](Troubleshooting)
+- [Providers and Models](Providers-and-Models.md)
+- [Chat and Projects](Chat-and-Projects.md)
+- [Tools and Approvals](Tools-and-Approvals.md)
+- [Troubleshooting](Troubleshooting.md)

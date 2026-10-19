@@ -40,7 +40,7 @@ Any of these locks Artemis immediately:
 ### Unauthorized access alerts
 
 1. Under **Unauthorized access**, set **Failed voice attempts**, **Failed password or Touch ID attempts** and the **Counted within** window.
-2. Turn on **Tell me on Telegram** (needs the Telegram bot from [Phone (Telegram)](Phone-Telegram)) and press **Send a test alert**.
+2. Turn on **Tell me on Telegram** (needs the Telegram bot from [Phone (Telegram)](Phone-Telegram.md)) and press **Send a test alert**.
 3. Optionally turn on **Send a photo from the camera**: one webcam picture goes with the alert and is not saved on the Mac. It needs camera access.
 
 After repeated failures Artemis locks for 5 minutes, then 15, 60 and 240 if it keeps happening. During a lockdown voice, password and Touch ID are off; only the recovery code works.
@@ -81,8 +81,8 @@ After repeated failures Artemis locks for 5 minutes, then 15, 60 and 240 if it k
 
 ## See also
 
-- [Sentinel (Voice)](Sentinel-Voice)
-- [Phone (Telegram)](Phone-Telegram)
-- [Tools and Approvals](Tools-and-Approvals)
-- [Scheduled Tasks](Scheduled-Tasks)
-- [Quick Window and Shortcuts](Quick-Window-and-Shortcuts)
+- [Sentinel (Voice)](Sentinel-Voice.md)
+- [Phone (Telegram)](Phone-Telegram.md)
+- [Tools and Approvals](Tools-and-Approvals.md)
+- [Scheduled Tasks](Scheduled-Tasks.md)
+- [Quick Window and Shortcuts](Quick-Window-and-Shortcuts.md)

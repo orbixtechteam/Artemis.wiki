@@ -86,7 +86,7 @@ Tool groups:
 
 ## See also
 
-- [Brains](Brains)
-- [Skills](Skills)
-- [Tools and Approvals](Tools-and-Approvals)
-- [Providers and Models](Providers-and-Models)
+- [Brains](Brains.md)
+- [Skills](Skills.md)
+- [Tools and Approvals](Tools-and-Approvals.md)
+- [Providers and Models](Providers-and-Models.md)

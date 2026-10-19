@@ -52,13 +52,13 @@ Up to 15 actions can run in one call, and `look` returns a screenshot after them
 
 ## Limits and safety
 
-- macOS only. Touch ID can be required before computer control; see [Security and App Lock](Security-and-App-Lock).
+- macOS only. Touch ID can be required before computer control; see [Security and App Lock](Security-and-App-Lock.md).
 - Computer control can reach anything your user account can. It is never given to sub-agents.
 - Text in screenshots is treated as untrusted data; Artemis does not follow instructions it sees on screen.
 
 ## See also
 
-- [Tools and Approvals](Tools-and-Approvals)
-- [Sentinel Voice](Sentinel-Voice)
-- [Browser](Browser)
-- [Troubleshooting](Troubleshooting)
+- [Tools and Approvals](Tools-and-Approvals.md)
+- [Sentinel Voice](Sentinel-Voice.md)
+- [Browser](Browser.md)
+- [Troubleshooting](Troubleshooting.md)

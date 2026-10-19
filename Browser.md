@@ -47,6 +47,6 @@ Artemis has an integrated browser next to the chat. It has its own tabs and its 
 
 ## See also
 
-- [Tools and Approvals](Tools-and-Approvals)
-- [Computer Control](Computer-Control)
-- [Phone (Telegram)](Phone-Telegram)
+- [Tools and Approvals](Tools-and-Approvals.md)
+- [Computer Control](Computer-Control.md)
+- [Phone (Telegram)](Phone-Telegram.md)

@@ -39,6 +39,6 @@ Artemis can run shell commands on your computer in two ways: `run_command` for o
 
 ## See also
 
-- [Tools and Approvals](Tools-and-Approvals)
-- [Computer Control](Computer-Control)
-- [MCP](MCP) (outside apps can run commands in the Artemis terminal)
+- [Tools and Approvals](Tools-and-Approvals.md)
+- [Computer Control](Computer-Control.md)
+- [MCP](MCP.md) (outside apps can run commands in the Artemis terminal)

@@ -86,8 +86,8 @@ When an outside app needs approval, Artemis shows a dialog even if it is in the 
 
 ## See also
 
-- [Tools and Approvals](Tools-and-Approvals)
-- [Files and Attachments](Files-and-Attachments)
-- [Terminal](Terminal)
-- [Notes](Notes)
-- [Security and App Lock](Security-and-App-Lock)
+- [Tools and Approvals](Tools-and-Approvals.md)
+- [Files and Attachments](Files-and-Attachments.md)
+- [Terminal](Terminal.md)
+- [Notes](Notes.md)
+- [Security and App Lock](Security-and-App-Lock.md)

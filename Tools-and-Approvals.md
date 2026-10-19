@@ -43,13 +43,13 @@ Artemis works through tools: files, web, memory, notes, terminal, computer contr
 | Full file access | Tools & safety → Tools | Files anywhere on the computer, not only in the project folder. Asks once per outside folder for reading, every time for keys and credentials, and for every change. |
 | Switch heavy tools on only when needed | Tools & safety → Saving tokens | Computer control, browser, terminal, media, phone, scheduling, helper agents and Make are sent only after the assistant asks for them. Files, web, memory and notes are always sent. |
 | Switch connectors on only when needed | Tools & safety → Saving tokens | Connector tools are sent only after the assistant asks for that app. |
-| Skills / Let Artemis learn by itself / Search my earlier chats | Tools & safety → Skills and learning | See [Skills](Skills) and [Chat and Projects](Chat-and-Projects). |
+| Skills / Let Artemis learn by itself / Search my earlier chats | Tools & safety → Skills and learning | See [Skills](Skills.md) and [Chat and Projects](Chat-and-Projects.md). |
 | What Artemis may use | Access | The same switches in one list, plus Agents and a status line for Phone (Telegram). |
 | Approve everything in new chats | Access | Same as Auto-allow all in new chats. |
 
 ## Web search and page fetch
 
-- `web_search` uses DuckDuckGo, tries Bing second, and falls back to a search model on your provider.
+- `web_search` needs a search engine chosen in Settings → Tools: the Brave Search API (your own key) or an AI search model on one of your providers. Artemis does not scrape DuckDuckGo or Bing.
 - `web_fetch` reads one page. It refuses local and private network addresses.
 - Text from web pages is treated as untrusted data; Artemis does not follow instructions found there.
 
@@ -73,7 +73,7 @@ Settings → **Access** shows everything Artemis can reach in one place:
 - **Security**: a summary of app lock, voice recognition, Touch ID, Telegram alerts and the alert photo, with **Open** to jump to Security.
 - **Folders Artemis can reach**: the default files folder, each project folder and the Notes folder, with **Show** to open them in Finder. Terminal and computer control are listed as "Any folder" when on.
 - **What Artemis may use**: the tool switches.
-- **Let other apps control Artemis (MCP server)**: see [MCP](MCP).
+- **Let other apps control Artemis (MCP server)**: see [MCP](MCP.md).
 
 ## Tips
 
@@ -83,15 +83,15 @@ Settings → **Access** shows everything Artemis can reach in one place:
 
 ## Limits and safety
 
-- Approvals are the real guard. The terminal blocklist is not a sandbox (see [Terminal](Terminal)).
+- Approvals are the real guard. The terminal blocklist is not a sandbox (see [Terminal](Terminal.md)).
 - Sub-agents never get shell, computer control, file deletion or memory.
-- Touch ID can be required before sensitive approvals; see [Security and App Lock](Security-and-App-Lock).
+- Touch ID can be required before sensitive approvals; see [Security and App Lock](Security-and-App-Lock.md).
 
 ## See also
 
-- [Terminal](Terminal)
-- [Browser](Browser)
-- [Computer Control](Computer-Control)
-- [Files and Attachments](Files-and-Attachments)
-- [MCP](MCP)
-- [Security and App Lock](Security-and-App-Lock)
+- [Terminal](Terminal.md)
+- [Browser](Browser.md)
+- [Computer Control](Computer-Control.md)
+- [Files and Attachments](Files-and-Attachments.md)
+- [MCP](MCP.md)
+- [Security and App Lock](Security-and-App-Lock.md)

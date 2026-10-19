@@ -19,12 +19,12 @@ While an answer is running you can keep typing. New messages wait in a queue abo
 | Model picker | Model for this chat |
 | Reasoning level | Auto, Low, Medium or High thinking for this chat |
 | Tools | Turns tools (files, memory, notes, web, terminal and the rest) on or off for this chat. Off sends a much smaller request, good for small local models and free-tier limits |
-| Agents | Lets Artemis hand parts of the work to helper agents. See [Sub-Agents](Sub-Agents) |
-| Brain mode | Who answers: one brain, or the council. See [Brains](Brains) |
-| Auto-allow all | Runs file edits, agent writes, web, terminal, computer control, Make and connectors without asking. Deleting files still asks. See [Tools and Approvals](Tools-and-Approvals) |
+| Agents | Lets Artemis hand parts of the work to helper agents. See [Sub-Agents](Sub-Agents.md) |
+| Brain mode | Who answers: one brain, or the council. See [Brains](Brains.md) |
+| Auto-allow all | Runs file edits, agent writes, web, terminal, computer control, Make and connectors without asking. Deleting files still asks. See [Tools and Approvals](Tools-and-Approvals.md) |
 | Project | Moves the chat into a project |
-| Attach (paperclip) | Adds files. See [Files and Attachments](Files-and-Attachments) |
-| Usage | Shows token and cost usage. See [Usage Limits](Usage-Limits) |
+| Attach (paperclip) | Adds files. See [Files and Attachments](Files-and-Attachments.md) |
+| Usage | Shows token and cost usage. See [Usage Limits](Usage-Limits.md) |
 
 Type `@` in the message box to mention a connector, skill, agent or Make, or to reuse a file from the Files library.
 
@@ -42,7 +42,7 @@ Type `@` in the message box to mention a connector, skill, agent or Make, or to 
 - **Tabs:** chats and notes open in tabs. `Cmd/Ctrl`-click (or **Open in new tab**) opens one in a new tab.
 - **Split view:** right-click a tab or a sidebar item and choose **Open in split view**. **Close split view** returns to one pane.
 
-Tab shortcuts, pinning and reordering are covered in [Quick Window and Shortcuts](Quick-Window-and-Shortcuts).
+Tab shortcuts, pinning and reordering are covered in [Quick Window and Shortcuts](Quick-Window-and-Shortcuts.md).
 
 ### Incognito chats
 
@@ -89,8 +89,8 @@ A project folder can also carry its own agents (`.artemis/agents/`), skills (`.a
 
 ## See also
 
-- [Files and Attachments](Files-and-Attachments)
-- [Tools and Approvals](Tools-and-Approvals)
-- [Memory](Memory)
-- [Notes](Notes)
-- [Quick Window and Shortcuts](Quick-Window-and-Shortcuts)
+- [Files and Attachments](Files-and-Attachments.md)
+- [Tools and Approvals](Tools-and-Approvals.md)
+- [Memory](Memory.md)
+- [Notes](Notes.md)
+- [Quick Window and Shortcuts](Quick-Window-and-Shortcuts.md)

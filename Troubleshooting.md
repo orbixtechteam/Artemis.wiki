@@ -10,7 +10,7 @@ Common problems and how to fix them. When something is unclear, open **Logs** in
 
 ## A local model (Ollama, LM Studio) forgets instructions or cuts off
 
-Ollama's default context window is small and silently cuts long prompts, including the system prompt and the tool list. Set `OLLAMA_CONTEXT_LENGTH=16384` (or more) on the server, or create a model with `PARAMETER num_ctx 16384` in a Modelfile. See [Providers and Models](Providers-and-Models).
+Ollama's default context window is small and silently cuts long prompts, including the system prompt and the tool list. Set `OLLAMA_CONTEXT_LENGTH=16384` (or more) on the server, or create a model with `PARAMETER num_ctx 16384` in a Modelfile. See [Providers and Models](Providers-and-Models.md).
 
 ## Screenshots or images are ignored, or the reply is empty after a screenshot
 
@@ -27,7 +27,7 @@ The model returned empty replies even after Artemis asked it to carry on. Try ag
 3. macOS may ask you to restart Artemis after granting a permission.
 4. From source, check with `pnpm selftest:computer`.
 
-Computer control works on macOS only. See [Computer Control](Computer-Control).
+Computer control works on macOS only. See [Computer Control](Computer-Control.md).
 
 ## macOS says the app cannot be opened
 
@@ -44,7 +44,7 @@ A global shortcut that another app already uses cannot be registered. **Settings
 - Lower **Microphone sensitivity** if other voices are picked up; raise it in a quiet room.
 - If you turned on voice recognition, check **Test my voice** in **Settings → Security**, or record your voice again.
 
-See [Sentinel (Voice)](Sentinel-Voice).
+See [Sentinel (Voice)](Sentinel-Voice.md).
 
 ## The Sentinel widget is not visible
 
@@ -85,9 +85,13 @@ Earlier builds were called Ares and kept data in `~/.ares`, `Documents/Ares Note
 
 ## See also
 
-- [Getting Started](Getting-Started)
-- [Providers and Models](Providers-and-Models)
-- [Tools and Approvals](Tools-and-Approvals)
-- [Computer Control](Computer-Control)
-- [Sentinel (Voice)](Sentinel-Voice)
-- [Phone (Telegram)](Phone-Telegram)
+- [Getting Started](Getting-Started.md)
+- [Providers and Models](Providers-and-Models.md)
+- [Tools and Approvals](Tools-and-Approvals.md)
+- [Computer Control](Computer-Control.md)
+- [Sentinel (Voice)](Sentinel-Voice.md)
+- [Phone (Telegram)](Phone-Telegram.md)
+
+## Artemis does not quit, or the Sentinel widget freezes
+
+Quitting closes every window and ends the app after at most a few seconds, even if a background step hangs. If the widget still freezes, note what Sentinel was doing (speaking, answering with images, expanded view) and send the log from **Settings → Logs**.

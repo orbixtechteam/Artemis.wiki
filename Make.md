@@ -52,6 +52,6 @@ Artemis can work with your [Make](https://www.make.com) (formerly Integromat) ac
 
 ## See also
 
-- [Scheduled Tasks](Scheduled-Tasks)
-- [Tools and Approvals](Tools-and-Approvals)
-- [MCP](MCP)
+- [Scheduled Tasks](Scheduled-Tasks.md)
+- [Tools and Approvals](Tools-and-Approvals.md)
+- [MCP](MCP.md)

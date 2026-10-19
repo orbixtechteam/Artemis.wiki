@@ -52,6 +52,6 @@ These are automatic; there is no setting for them in the UI.
 
 ## See also
 
-- [Providers and Models](Providers-and-Models)
-- [Chat and Projects](Chat-and-Projects)
-- [Scheduled Tasks](Scheduled-Tasks)
+- [Providers and Models](Providers-and-Models.md)
+- [Chat and Projects](Chat-and-Projects.md)
+- [Scheduled Tasks](Scheduled-Tasks.md)

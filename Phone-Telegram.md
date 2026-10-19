@@ -55,7 +55,7 @@ In a desktop chat you can ask Artemis to send something to your phone, for examp
 
 - Set **Project folder for phone chats** so phone tasks can work with files in that project.
 - Use `/chats` to pick up a desktop conversation on the phone and keep it in sync.
-- The bot is also where lock alerts arrive (see [Security and App Lock](Security-and-App-Lock)).
+- The bot is also where lock alerts arrive (see [Security and App Lock](Security-and-App-Lock.md)).
 
 ## Limits and safety
 
@@ -66,8 +66,8 @@ In a desktop chat you can ask Artemis to send something to your phone, for examp
 
 ## See also
 
-- [Security and App Lock](Security-and-App-Lock)
-- [Computer Control](Computer-Control)
-- [Notes](Notes)
-- [Memory](Memory)
-- [Scheduled Tasks](Scheduled-Tasks)
+- [Security and App Lock](Security-and-App-Lock.md)
+- [Computer Control](Computer-Control.md)
+- [Notes](Notes.md)
+- [Memory](Memory.md)
+- [Scheduled Tasks](Scheduled-Tasks.md)

@@ -31,7 +31,7 @@ The ghost button at the top of the sidebar starts a **New incognito chat: not sa
 ## Tips
 
 - Keep each fact to one short sentence. Memory is sent with every chat, so a long list costs tokens on every message.
-- Use memory for facts about you. Use [Notes](Notes) for longer knowledge and [Skills](Skills) for how to do a task.
+- Use memory for facts about you. Use [Notes](Notes.md) for longer knowledge and [Skills](Skills.md) for how to do a task.
 - Models that cannot call tools can still save and forget facts: Artemis lets them mark a fact at the end of a reply, and saves it for them.
 - Importing ChatGPT or Claude data (Settings → General → Import) can also bring in memories.
 
@@ -43,7 +43,7 @@ The ghost button at the top of the sidebar starts a **New incognito chat: not sa
 
 ## See also
 
-- [Notes](Notes)
-- [Skills](Skills)
-- [Chat and Projects](Chat-and-Projects)
-- [Phone (Telegram)](Phone-Telegram)
+- [Notes](Notes.md)
+- [Skills](Skills.md)
+- [Chat and Projects](Chat-and-Projects.md)
+- [Phone (Telegram)](Phone-Telegram.md)

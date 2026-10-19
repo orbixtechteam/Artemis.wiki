@@ -69,7 +69,7 @@ After a task with several steps, the **Learning model** decides whether it is wo
 
 ## See also
 
-- [Sub-Agents](Sub-Agents)
-- [Brains](Brains)
-- [Memory](Memory)
-- [Chat and Projects](Chat-and-Projects)
+- [Sub-Agents](Sub-Agents.md)
+- [Brains](Brains.md)
+- [Memory](Memory.md)
+- [Chat and Projects](Chat-and-Projects.md)

@@ -35,7 +35,7 @@ model-id
 model-id | price in | price out
 ```
 
-Prices are USD per 1M tokens and optional. Artemis uses them to estimate spending and enforce [usage limits](Usage-Limits). Models without a price count as free (local models, for example).
+Prices are USD per 1M tokens and optional. Artemis uses them to estimate spending and enforce [usage limits](Usage-Limits.md). Models without a price count as free (local models, for example).
 
 Internally a model is addressed as `prov:<providerId>:<modelId>`.
 
@@ -95,8 +95,8 @@ Things to know:
 
 ## See also
 
-- [Getting Started](Getting-Started)
-- [Usage Limits](Usage-Limits)
-- [Brains](Brains)
-- [Sentinel Voice](Sentinel-Voice)
-- [Troubleshooting](Troubleshooting)
+- [Getting Started](Getting-Started.md)
+- [Usage Limits](Usage-Limits.md)
+- [Brains](Brains.md)
+- [Sentinel Voice](Sentinel-Voice.md)
+- [Troubleshooting](Troubleshooting.md)

@@ -43,7 +43,7 @@ A theme file looks like this:
 
 - Themes load in this order, and a later one with the same `id` wins: built-in (`electron/themes`), your user themes folder, then the project's `.artemis/themes` folder. A project can carry its own themes.
 - When a project with a folder is open, **Open folder** and **Import .json** use the project's themes folder.
-- An MCP client can switch the theme with `artemis_set_theme` (see [MCP](MCP)).
+- An MCP client can switch the theme with `artemis_set_theme` (see [MCP](MCP.md)).
 
 ## Limits and safety
 
@@ -51,7 +51,7 @@ A theme file looks like this:
 
 ## See also
 
-- [Custom themes folder](https://github.com/Perfect-infinty/Artemis/tree/main/custom-themes): ready-made themes and the full variable list
-- [MCP](MCP)
-- [Quick Window and Shortcuts](Quick-Window-and-Shortcuts)
-- [Getting Started](Getting-Started)
+- [Custom themes folder](../../custom-themes/README.md): ready-made themes and the full variable list
+- [MCP](MCP.md)
+- [Quick Window and Shortcuts](Quick-Window-and-Shortcuts.md)
+- [Getting Started](Getting-Started.md)

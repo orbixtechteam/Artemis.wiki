@@ -42,7 +42,7 @@ Set them in **Settings → Keyboard shortcuts**: click a box and press the keys.
 | Lock Artemis (needs a password set in Security) | `Cmd+Option+Shift+L` | Any app |
 | Command palette | `Cmd/Ctrl+K` | Artemis window |
 | Find in chat or note (not configurable) | `Cmd/Ctrl+F` | Artemis window |
-| Sentinel push-to-talk (set in Settings → Voice) | Off | Any app (see [Sentinel](Sentinel-Voice)) |
+| Sentinel push-to-talk (set in Settings → Voice) | Off | Any app (see [Sentinel](Sentinel-Voice.md)) |
 | Emergency stop for computer control | `Cmd/Ctrl+Shift+Esc` | Any app, while Artemis controls the computer |
 
 ## Settings
@@ -69,8 +69,8 @@ Set them in **Settings → Keyboard shortcuts**: click a box and press the keys.
 
 ## See also
 
-- [Chat and Projects](Chat-and-Projects)
-- [Notes](Notes)
-- [Sentinel (Voice)](Sentinel-Voice)
-- [Security and App Lock](Security-and-App-Lock)
-- [Troubleshooting](Troubleshooting)
+- [Chat and Projects](Chat-and-Projects.md)
+- [Notes](Notes.md)
+- [Sentinel (Voice)](Sentinel-Voice.md)
+- [Security and App Lock](Security-and-App-Lock.md)
+- [Troubleshooting](Troubleshooting.md)
